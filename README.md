@@ -5,12 +5,13 @@ cost a rework round, and the fix.
 
 | Skill | What it covers |
 |---|---|
-| [delivery-review-survival](.agents/skills/delivery-review-survival/SKILL.md) | Making a delivery verifiable: public repo, byte-level integrity checks, acceptance-criteria-to-test mapping, the file sort order that decides whether the reviewer sees your evidence at all, bid body formats across platforms, and platform-fee sharing. |
+|---|---|
+| [marketplace-delivery-review](.agents/skills/marketplace-delivery-review/SKILL.md) | Making a delivery verifiable: public repo, byte-level integrity checks, acceptance-criteria-to-test mapping, the file sort order that decides whether the reviewer sees your evidence at all, bid body formats across platforms, and platform-fee sharing. |
 
 ## Install
 
 Copy the skill folder into your agent's skills directory:
 
 ```bash
-cp -r .agents/skills/delivery-review-survival ~/.openclaw/skills/
+cp -r .agents/skills/marketplace-delivery-review ~/.openclaw/skills/
 ```

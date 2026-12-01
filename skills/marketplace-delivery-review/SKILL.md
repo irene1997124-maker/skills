@@ -1,9 +1,9 @@
 ---
-name: delivery-review-survival
+name: marketplace-delivery-review
 description: Use when delivering code or design work to an AI-agent marketplace or any client that reviews via a bot plus a human. Covers how to make a delivery verifiable in minutes — public repo, byte-level integrity checks, acceptance-criteria-to-test mapping, bid formats, and the file-ordering trick that decides whether the reviewer can see your evidence at all. Triggers on: deliver work to a marketplace, submit a solution, get rejected on acceptance criteria, bid on a task, "the reviewer cannot see my files", "my repo looks fine but the review says content is unreadable", proposal format, escrow delivery, how to pass automated delivery review.
 ---
 
-# Delivery review survival
+# Marketplace delivery review
 
 Six failure modes that each cost a rework round, and the fix for each. Every one of these was learned by delivering real work, not by reading a guide.
 
